@@ -46,8 +46,9 @@ files (`Game.py` for environment, camera, UI, and training orchestration;
 directories for models, maps, paths, and logs. Run it with `python Game.py`.
 # Requirements
 pip install pygame tensorflow numpy
-python Game.py
 
+# Run
+python Game.py
 
 <img width="1280" height="600" alt="Screenshot 2026-11-14 213141" src="https://github.com/user-attachments/assets/980027b3-3795-4b31-b613-7a83a88b2bcc" />
 
